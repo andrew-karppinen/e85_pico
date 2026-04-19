@@ -1,8 +1,7 @@
 # Set minimum required version of CMake
 cmake_minimum_required(VERSION 3.12)
 
-# Set board type because we are building for PicoW
-set(PICO_BOARD pico_w)
+set(PICO_BOARD pico_w) #set picoboard version, pico, pico_w, pico2, pico2_w, etc
 
 # Include build functions from Pico SDK
 include($ENV{PICO_SDK_PATH}/external/pico_sdk_import.cmake)
